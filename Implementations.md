@@ -1,6 +1,6 @@
 ## Implementations
 
- - [node-mapnik](https://github.com/mapnik/node-mapnik) was the first and is still the most extensive implementation of the core concepts for working with Vector Tiles. It provides a `mapnik.VectorTile` object that can be used in a read/write fashion and is able to serialize data into protobuf format as well as GeoJSON. It is the basis for, and a dependency of, most of the other software below that provide APIs to vector tiles. To learn more about what node-mapnik implements by checking out the [vector tile tests]() and [API documentation]().
+ - [node-mapnik](https://github.com/mapnik/node-mapnik) was the first and is still the most extensive implementation of the core concepts for working with Vector Tiles. It provides a `mapnik.VectorTile` object that can be used in a read/write fashion and is able to serialize data into protobuf format as well as GeoJSON. It is the basis for, and a dependency of, most of the other software below that provide APIs to vector tiles. To learn more about what node-mapnik implements by checking out the [vector tile tests]() and [API documentation](https://github.com/mapnik/node-mapnik/wiki/API#new-mapnikvectortilez-x-y).
 
 ## Serialization format
 
