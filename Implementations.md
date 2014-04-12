@@ -19,7 +19,7 @@ The encoding specification for the format currently can be found inside [mapnik-
 
 ## Parsers (decoding)
 
- - [pbf.cpp](https://github.com/mapbox/pbf.cpp) - A C++ header-only protobuf decoder designed be used as a basis to to build a lazy vector tile decoder.
+ - [pbf.hpp](https://github.com/mapbox/pbf.hpp) - A C++ header-only protobuf decoder designed be used as a basis to to build a lazy vector tile decoder.
  - [pbf.js](https://github.com/mapbox/pbf) - A Javascript protobuf decoder designed be used as a basis to to build a lazy vector tile decoder either in the browser or serverside with node.js
 
 ## Serialization (encoding)
