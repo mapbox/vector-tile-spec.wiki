@@ -1,4 +1,14 @@
 
+## Core API
+
+ - [node-mapnik](https://github.com/mapnik/node-mapnik) was the first and is still the most extensive implementation of the core concepts for working with Vector Tiles. It provides a `mapnik.VectorTile` object that can be used in a read/write fashion and is able to serialize data into protobuf format as well as GeoJSON. It is the basis for, and a dependency of, most of the other software below that provide APIs to vector tiles. To learn more about what node-mapnik implements by checking out the [vector tile tests]() and [API documentation]().
+
+## Serialization format
+
+Vector tiles can be serialized/encoded in a variety of formats
+
+ - Protocol Buffers (aka protobuf or pbf). This is the most optimal format for encoding both for size and parsing speed. The encoding specification for the format currently can be found inside [mapnik-vector-tile](https://github.com/mapbox/mapnik-vector-tile/blob/master/proto/vector_tile.proto).
+ - GeoJSON - This format is slightly less optimal for space and slower to parse (in most circumstances) but works great for many purposes. `node-mapnik` is able to convert vector tiles from protobuf format to GeoJSON.
 
 ## Servers
 
@@ -9,9 +19,14 @@
 
  - 
 
+## Storage
+
+ - [node-mbtiles](https://github.com/mapbox/node-mbtiles) can be used to store vector tiles inside the [mbtiles](https://www.mapbox.com/developers/mbtiles/) format (basically inside a single sqlite database). While `node-mbtiles` does not known anything specific about vector tiles, it works fine for this task because its generic enough and supports inserting any binary blog for a tile (either an image like a png or a protobuf like vector tiles).
+
 ## Write
 
  - [tilelive-bridge](https://github.com/mapbox/tilelive-bridge) is an API for creating vector tiles from traditional geodata sources like shapefiles and GeoJSON. It is used inside [TileMill 2.x](https://github.com/mapbox/tm2) and depends on [node-mapnik](https://github.com/mapnik/node-mapnik).
+ - `render-vector` command in [Datamaps](https://github.com/ericfischer/datamaps) can be used to create vector tiles and store them in an mbtiles
 
 ## Read
  - [tilelive-vector](https://github.com/mapbox/tilelive-vector) (uses [node-mapnik](https://github.com/mapnik/node-mapnik)) is able to render vector tiles to style image tiles given a Mapnik/TileMill stylesheet
