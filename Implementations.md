@@ -1,6 +1,6 @@
 This page lists implementations of software that work with vector tiles using the Mapbox protobuf format.
 
-Get in touch with @springmeyer if you have any questions about this listing.
+Get in touch with [@springmeyer](https://github.com/springmeyer/) if you have any questions about this listing.
 
 Overall [node-mapnik](https://github.com/mapnik/node-mapnik) was the first and is still the most extensive implementation of the core concepts for working with vector tiles. It provides a `mapnik.VectorTile` object that can be used in a read/write fashion and is able to serialize data into protobuf format as well as GeoJSON. It is the basis for, and a dependency of, most of the other serverside software below that provide APIs to vector tiles. Learn more about what node-mapnik implements by checking out the [vector tile tests](https://github.com/mapnik/node-mapnik/blob/master/test/vector-tile.test.js) and [API documentation](https://github.com/mapnik/node-mapnik/wiki/API#new-mapnikvectortilez-x-y).
 
