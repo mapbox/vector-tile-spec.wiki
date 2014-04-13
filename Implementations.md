@@ -1,6 +1,6 @@
 ## Implementations
 
- - [node-mapnik](https://github.com/mapnik/node-mapnik) was the first and is still the most extensive implementation of the core concepts for working with Vector Tiles. It provides a `mapnik.VectorTile` object that can be used in a read/write fashion and is able to serialize data into protobuf format as well as GeoJSON. It is the basis for, and a dependency of, most of the other software below that provide APIs to vector tiles. To learn more about what node-mapnik implements by checking out the [vector tile tests]() and [API documentation](https://github.com/mapnik/node-mapnik/wiki/API#new-mapnikvectortilez-x-y).
+ - [node-mapnik](https://github.com/mapnik/node-mapnik) was the first and is still the most extensive implementation of the core concepts for working with Vector Tiles. It provides a `mapnik.VectorTile` object that can be used in a read/write fashion and is able to serialize data into protobuf format as well as GeoJSON. It is the basis for, and a dependency of, most of the other software below that provide APIs to vector tiles. Learn more about what node-mapnik implements by checking out the [vector tile tests](https://github.com/mapnik/node-mapnik/blob/master/test/vector-tile.test.js) and [API documentation](https://github.com/mapnik/node-mapnik/wiki/API#new-mapnikvectortilez-x-y).
 
 ## Serialization format
 
@@ -18,7 +18,6 @@ The encoding specification for the format currently can be found inside [mapnik-
  - [tessera](https://github.com/mojodna/tessera) - A developers toolbox for working with tiles in a variety of formats but specialized to make setting up tile urls easy for working with vector tiles. Uses the same core libraries as TileMill.
 
 ## Parsers (decoding)
-
  - [pbf.hpp](https://github.com/mapbox/pbf.hpp) - A C++ header-only protobuf decoder designed be used as a basis to to build a lazy vector tile decoder.
  - [pbf.js](https://github.com/mapbox/pbf) - A Javascript protobuf decoder designed be used as a basis to to build a lazy vector tile decoder either in the browser or serverside with node.js
 
@@ -31,6 +30,7 @@ The encoding specification for the format currently can be found inside [mapnik-
 ## Write
  - [tilelive-bridge](https://github.com/mapbox/tilelive-bridge) is an API for creating vector tiles from traditional geodata sources like shapefiles and GeoJSON. It is used inside [TileMill 2.x](https://github.com/mapbox/tm2) and depends on [node-mapnik](https://github.com/mapnik/node-mapnik).
  - [Datamaps](https://github.com/ericfischer/datamaps) can be used to create vector tiles and store them in an mbtiles. See the `render-vector` command.
+ - [vector-tiles-producer](https://github.com/vross/vector-tiles-producer) Command line tool in C++ to creates vector tiles for a given area at chosen zoom levels using a Mapnik XML.
 
 ## Read
  - [tilelive-vector](https://github.com/mapbox/tilelive-vector) (uses [node-mapnik](https://github.com/mapnik/node-mapnik)) is able to render vector tiles to style image tiles given a Mapnik/TileMill stylesheet
