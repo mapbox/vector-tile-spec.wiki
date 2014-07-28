@@ -27,7 +27,7 @@ The encoding specification for the format currently can be found inside [mapnik-
  - Java: [java-vector-tile](https://github.com/ElectronicChartCentre/java-vector-tile)
 
 ## Storage
- - [node-mbtiles](https://github.com/mapbox/node-mbtiles) can be used to store vector tiles inside the [mbtiles](https://www.mapbox.com/developers/mbtiles/) format (basically inside a single sqlite database). While `node-mbtiles` does not known anything specific about vector tiles, it works fine for this task because its generic enough and supports inserting any binary blog for a tile (either an image like a png or a protobuf like vector tiles).
+ - [node-mbtiles](https://github.com/mapbox/node-mbtiles) can be used to store vector tiles inside the [mbtiles](https://www.mapbox.com/developers/mbtiles/) format (basically inside a single sqlite database). While `node-mbtiles` does not known anything specific about vector tiles, it works fine for this task because its generic enough and supports inserting any binary blob for a tile (either an image like a png or a protobuf like vector tiles).
 
 ## Write
  - [tilelive-bridge](https://github.com/mapbox/tilelive-bridge) is an API for creating vector tiles from traditional geodata sources like shapefiles and GeoJSON. It is used inside [TileMill 2.x](https://github.com/mapbox/tm2) and depends on [node-mapnik](https://github.com/mapnik/node-mapnik).
