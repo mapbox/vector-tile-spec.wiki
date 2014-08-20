@@ -39,7 +39,7 @@ The encoding specification for the format currently can be found inside [mapnik-
  - [WhirlyGlobe/Maply](https://github.com/trailbehind/WhirlyGlobe/blob/feature/mapnik-vector-tiles/WhirlyGlobeSrc/WhirlyGlobe-MaplyComponent/src/MaplyMapnikVectorTiles.mm) is able to read and render vector tiles(and style with mapnik xml) on iOS devices.
  
 ## Debugging tools
- - [tileinfo](https://github.com/mapbox/mapnik-vector-tile/blob/master/examples/c%2B%2B/README.md) Command line tool to inspect what is inspect a vector tile.
+ - [tileinfo](https://github.com/mapbox/mapnik-vector-tile/blob/master/examples/c%2B%2B/README.md) Command line tool to inspect what is inside a vector tile.
 
 ## Sample Code
 
