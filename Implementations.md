@@ -38,7 +38,7 @@ The encoding specification for the format currently can be found inside [mapnik-
 ## Read
  - [tilelive-vector](https://github.com/mapbox/tilelive-vector) (uses [node-mapnik](https://github.com/mapnik/node-mapnik)) is able to render vector tiles to style image tiles given a Mapnik/TileMill stylesheet
  - [WhirlyGlobe/Maply](https://github.com/trailbehind/WhirlyGlobe/blob/feature/mapnik-vector-tiles/WhirlyGlobeSrc/WhirlyGlobe-MaplyComponent/src/MaplyMapnikVectorTiles.mm) is able to read and render vector tiles(and style with mapnik xml) on iOS devices.
-- [Leaflet.MapboxVectorTile](https://github.com/SpatialServer/Leaflet.MapboxVectorTile) is able to read PBF MapboxVectorTiles from a REST endpoint and render them as a TileLayer on a Leaflet Map. Use this option if you want to utilize vector tiles on a standard Leaflet web map without needing WebGL.
+ - [Leaflet.MapboxVectorTile](https://github.com/SpatialServer/Leaflet.MapboxVectorTile) is able to read PBF MapboxVectorTiles from a REST endpoint and render them as a TileLayer on a Leaflet Map. Use this option if you want to utilize vector tiles on a standard Leaflet web map without needing WebGL.
  
 ## Debugging tools
  - [tileinfo](https://github.com/mapbox/mapnik-vector-tile/blob/master/examples/c%2B%2B/README.md) Command line tool to inspect what is inside a vector tile.
