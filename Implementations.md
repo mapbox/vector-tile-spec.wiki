@@ -16,7 +16,7 @@ The encoding specification for the format currently can be found inside [mapnik-
 ## Servers
  - [TileMill 2.x](https://github.com/mapbox/tm2) - TileMill is a desktop design studio for both creating and rendering vector tiles, but internally uses tilelive.js modules to handle vector tiles (see `tilelive-bridge` and `tilelive-vector` below).
  - [tessera](https://github.com/mojodna/tessera) - A developers toolbox for working with tiles in a variety of formats but specialized to make setting up tile urls easy for working with vector tiles. Uses the same core libraries as TileMill.
-- [SpatialServer (PGRestAPI)] - A multipurpose GeoSpatial NodeJS web server created at [SpatialDev](http://spatialdev.com) that not only serves MBTiles stuffed with vector tiles, it can also cut vector tiles on the fly from a PostGIS database.
+ - [SpatialServer (PGRestAPI)](https://github.com/spatialdev/PGRestAPI) - A multi-purpose GeoSpatial NodeJS web server created at [SpatialDev](http://spatialdev.com) that not only serves MBTiles stuffed with vector tiles, it can also cut vector tiles on the fly from a PostGIS database.
 
 ## Parsers (decoding)
  - [pbf.hpp](https://github.com/mapbox/pbf.hpp) - A C++ header-only protobuf decoder designed be used as a basis to to build a lazy vector tile decoder.
