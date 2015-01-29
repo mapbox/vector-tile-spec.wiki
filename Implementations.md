@@ -16,6 +16,7 @@ The encoding specification for the format currently can be found inside [mapnik-
 ## Servers
  - [TileMill 2.x](https://github.com/mapbox/tm2) - TileMill is a desktop design studio for both creating and rendering vector tiles, but internally uses tilelive.js modules to handle vector tiles (see `tilelive-bridge` and `tilelive-vector` below).
  - [tessera](https://github.com/mojodna/tessera) - A developers toolbox for working with tiles in a variety of formats but specialized to make setting up tile urls easy for working with vector tiles. Uses the same core libraries as TileMill.
+- [SpatialServer (PGRestAPI)] - A multipurpose GeoSpatial NodeJS web server created at [SpatialDev](http://spatialdev.com) that not only serves MBTiles stuffed with vector tiles, it can also cut vector tiles on the fly from a PostGIS database.
 
 ## Parsers (decoding)
  - [pbf.hpp](https://github.com/mapbox/pbf.hpp) - A C++ header-only protobuf decoder designed be used as a basis to to build a lazy vector tile decoder.
@@ -37,6 +38,7 @@ The encoding specification for the format currently can be found inside [mapnik-
 ## Read
  - [tilelive-vector](https://github.com/mapbox/tilelive-vector) (uses [node-mapnik](https://github.com/mapnik/node-mapnik)) is able to render vector tiles to style image tiles given a Mapnik/TileMill stylesheet
  - [WhirlyGlobe/Maply](https://github.com/trailbehind/WhirlyGlobe/blob/feature/mapnik-vector-tiles/WhirlyGlobeSrc/WhirlyGlobe-MaplyComponent/src/MaplyMapnikVectorTiles.mm) is able to read and render vector tiles(and style with mapnik xml) on iOS devices.
+- [Leaflet.MapboxVectorTile](https://github.com/SpatialServer/Leaflet.MapboxVectorTile) is able to read PBF MapboxVectorTiles from a REST endpoint and render them as a TileLayer on a Leaflet Map. Use this option if you want to utilize vector tiles on a standard Leaflet web map without needing WebGL.
  
 ## Debugging tools
  - [tileinfo](https://github.com/mapbox/mapnik-vector-tile/blob/master/examples/c%2B%2B/README.md) Command line tool to inspect what is inside a vector tile.
