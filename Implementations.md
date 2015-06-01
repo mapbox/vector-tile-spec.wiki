@@ -14,7 +14,7 @@ This page lists implementations of libraries and applications that support the M
  - [geojson-vt](https://github.com/mapbox/geojson-vt) - Slice GeoJSON into vector tiles on the fly in the browser.
  - [Mapbox GL Native](https://github.com/mapbox/mapbox-gl-native) - C++/OpenGL vector maps library.
  - [Mapbox GL JS](https://github.com/mapbox/mapbox-gl-js) - JavaScript/WebGL vector maps library.
-
+ - [Nutiteq Maps SDK 3.x](https://developer.nutiteq.com) - Mobile maps library for iOS, Android, Windows Phone and Xamarin
 
 ### Applications / Command line tools
  - [Mapbox Studio](https://github.com/mapbox/mapbox-studio) - Desktop design studio for both creating vector tiles from raw geodata and for rendering them on-the-fly into image tiles. Internally uses `tilelive.js` modules to handle vector tiles (see `tilelive-bridge` and `tilelive-vector`)
