@@ -15,7 +15,7 @@ This page lists implementations of libraries and applications that support the M
  - [geojson-vt](https://github.com/mapbox/geojson-vt) - Slice GeoJSON into vector tiles on the fly in the browser.
  - [Mapbox GL Native](https://github.com/mapbox/mapbox-gl-native) - C++/OpenGL vector maps library.
  - [Mapbox GL JS](https://github.com/mapbox/mapbox-gl-js) - JavaScript/WebGL vector maps library.
- - [Nutiteq Maps SDK 3.x](https://developer.nutiteq.com) - C++ maps library for Mac OS X, iOS, Android, Windows Phone and Xamarin
+ - [Nutiteq Maps SDK 3.x](https://developer.nutiteq.com) - C++ maps library for iOS, Android, Windows Phone and Xamarin with bindings for Java/ObjectiveC and C#
  - [Mapzen Tangram](https://github.com/tangrams/tangram) - JavaScript library for rendering 2D & 3D maps live in a web browser with WebGL, supports MVT, GeoJSON, TopoJSON
  - [Mapzen Tangram-es](https://github.com/mapbox/vector-tile-spec/wiki/Implementations) - C++ library for rendering 2D and 3D maps using OpenGL ES 2 with custom styling and interactions
 
